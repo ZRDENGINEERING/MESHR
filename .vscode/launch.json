@@ -1,0 +1,53 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "00 MESH breakline prep",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main_mesh.py",
+            "args": [
+                "brkprep"
+            ],
+            "cwd": "${workspaceFolder}/src",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "01 MESH flow",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main_mesh.py",
+            "args": [
+                "flow"
+            ],
+            "cwd": "${workspaceFolder}/src",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "02 MESH mesh",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main_mesh.py",
+            "args": [
+                "mesh"
+            ],
+            "cwd": "${workspaceFolder}/src",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "90 MESH rascheck",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main_mesh.py",
+            "args": [
+                "rascheck"
+            ],
+            "cwd": "${workspaceFolder}/src",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        }
+    ]
+}
